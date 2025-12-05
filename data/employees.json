@@ -1,0 +1,267 @@
+[
+  {
+    "id": "EMP-001",
+    "name": "Amina Patel",
+    "age": 32,
+    "class": "Platform Engineering",
+    "subjects": ["GraphQL", "Node.js", "Kubernetes"],
+    "attendance": 96,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 95 },
+      { "month": "Feb", "percentage": 97 },
+      { "month": "Mar", "percentage": 96 }
+    ],
+    "roleTitle": "Staff Engineer",
+    "email": "amina.patel@example.com",
+    "location": "New York",
+    "status": "Active",
+    "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+    "tags": ["Mentor", "D&I Council"],
+    "projects": ["Atlas API", "Realtime Mesh"],
+    "bio": "Leads the graph platform initiative with a focus on DX.",
+    "flagged": false
+  },
+  {
+    "id": "EMP-002",
+    "name": "Luca Moretti",
+    "age": 28,
+    "class": "Data Science",
+    "subjects": ["Python", "ML Ops", "Analytics"],
+    "attendance": 88,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 82 },
+      { "month": "Feb", "percentage": 90 },
+      { "month": "Mar", "percentage": 92 }
+    ],
+    "roleTitle": "Senior Data Scientist",
+    "email": "luca.moretti@example.com",
+    "location": "Milan",
+    "status": "Active",
+    "avatar": "https://randomuser.me/api/portraits/men/65.jpg",
+    "tags": ["Keynote Speaker"],
+    "projects": ["Insight Lake", "Forecast Core"],
+    "bio": "Brings clarity to data stories and experimentation.",
+    "flagged": false
+  },
+  {
+    "id": "EMP-003",
+    "name": "Sofia Nguyen",
+    "age": 35,
+    "class": "Design Systems",
+    "subjects": ["Design Tokens", "Accessibility", "Storybook"],
+    "attendance": 92,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 90 },
+      { "month": "Feb", "percentage": 94 },
+      { "month": "Mar", "percentage": 92 }
+    ],
+    "roleTitle": "Product Design Lead",
+    "email": "sofia.nguyen@example.com",
+    "location": "Singapore",
+    "status": "On Leave",
+    "avatar": "https://randomuser.me/api/portraits/women/9.jpg",
+    "tags": ["A11y Guild", "Brand"],
+    "projects": ["Nebula Design Kit"],
+    "bio": "Creates joyful, inclusive experiences.",
+    "flagged": false
+  },
+  {
+    "id": "EMP-004",
+    "name": "Mateo Silva",
+    "age": 30,
+    "class": "Platform Engineering",
+    "subjects": ["Terraform", "Security", "Observability"],
+    "attendance": 98,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 99 },
+      { "month": "Feb", "percentage": 97 },
+      { "month": "Mar", "percentage": 98 }
+    ],
+    "roleTitle": "Site Reliability Lead",
+    "email": "mateo.silva@example.com",
+    "location": "São Paulo",
+    "status": "Active",
+    "avatar": "https://randomuser.me/api/portraits/men/6.jpg",
+    "tags": ["Game Day", "Runbooks"],
+    "projects": ["Reliability Radar"],
+    "bio": "Owns resilience playbooks and automation.",
+    "flagged": false
+  },
+  {
+    "id": "EMP-005",
+    "name": "Isabella Reyes",
+    "age": 27,
+    "class": "Customer Success",
+    "subjects": ["Playbooks", "Engagement", "Churn Ops"],
+    "attendance": 87,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 84 },
+      { "month": "Feb", "percentage": 88 },
+      { "month": "Mar", "percentage": 89 }
+    ],
+    "roleTitle": "Customer Strategist",
+    "email": "isabella.reyes@example.com",
+    "location": "Austin",
+    "status": "Active",
+    "avatar": "https://randomuser.me/api/portraits/women/29.jpg",
+    "tags": ["Voice of Customer"],
+    "projects": ["Pulse Council"],
+    "bio": "Connects enterprise customers with the roadmap.",
+    "flagged": true
+  },
+  {
+    "id": "EMP-006",
+    "name": "Noah Fischer",
+    "age": 41,
+    "class": "Finance Ops",
+    "subjects": ["Forecasting", "Procurement"],
+    "attendance": 91,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 92 },
+      { "month": "Feb", "percentage": 91 },
+      { "month": "Mar", "percentage": 90 }
+    ],
+    "roleTitle": "Finance Director",
+    "email": "noah.fischer@example.com",
+    "location": "Berlin",
+    "status": "Active",
+    "avatar": "https://randomuser.me/api/portraits/men/0.jpg",
+    "tags": ["Budget Review"],
+    "projects": ["North Star Planning"],
+    "bio": "Aligns capital allocation with growth bets.",
+    "flagged": false
+  },
+  {
+    "id": "EMP-007",
+    "name": "Harper James",
+    "age": 29,
+    "class": "People Operations",
+    "subjects": ["Talent Brand", "Mobility"],
+    "attendance": 93,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 91 },
+      { "month": "Feb", "percentage": 94 },
+      { "month": "Mar", "percentage": 94 }
+    ],
+    "roleTitle": "People Partner",
+    "email": "harper.james@example.com",
+    "location": "London",
+    "status": "Active",
+    "avatar": "https://randomuser.me/api/portraits/women/3.jpg",
+    "tags": ["Culture Lab"],
+    "projects": ["Pulse Survey"],
+    "bio": "Pairs storytelling with analytics for people programs.",
+    "flagged": false
+  },
+  {
+    "id": "EMP-008",
+    "name": "Ethan Brooks",
+    "age": 34,
+    "class": "Sales Engineering",
+    "subjects": ["Solutions", "Demos", "Enablement"],
+    "attendance": 80,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 78 },
+      { "month": "Feb", "percentage": 79 },
+      { "month": "Mar", "percentage": 83 }
+    ],
+    "roleTitle": "Principal SE",
+    "email": "ethan.brooks@example.com",
+    "location": "Chicago",
+    "status": "Inactive",
+    "avatar": "https://randomuser.me/api/portraits/men/22.jpg",
+    "tags": ["Demo Guild"],
+    "projects": ["Lightning Lab"],
+    "bio": "Crafts immersive product tours.",
+    "flagged": true
+  },
+  {
+    "id": "EMP-009",
+    "name": "Maya Thompson",
+    "age": 31,
+    "class": "AI Research",
+    "subjects": ["LLMs", "Ethics", "Evaluation"],
+    "attendance": 97,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 97 },
+      { "month": "Feb", "percentage": 98 },
+      { "month": "Mar", "percentage": 96 }
+    ],
+    "roleTitle": "AI Research Lead",
+    "email": "maya.thompson@example.com",
+    "location": "Toronto",
+    "status": "Active",
+    "avatar": "https://randomuser.me/api/portraits/women/57.jpg",
+    "tags": ["Ethics Board"],
+    "projects": ["Aurora Guard"],
+    "bio": "Explores safe, useful AI accelerants.",
+    "flagged": false
+  },
+  {
+    "id": "EMP-010",
+    "name": "Jonah Bennett",
+    "age": 26,
+    "class": "Product Marketing",
+    "subjects": ["Narratives", "GTM", "Segmentation"],
+    "attendance": 86,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 84 },
+      { "month": "Feb", "percentage": 87 },
+      { "month": "Mar", "percentage": 87 }
+    ],
+    "roleTitle": "Product Marketing Manager",
+    "email": "jonah.bennett@example.com",
+    "location": "Seattle",
+    "status": "Active",
+    "avatar": "https://randomuser.me/api/portraits/men/28.jpg",
+    "tags": ["Launch Ops"],
+    "projects": ["Signal Stories"],
+    "bio": "Builds crisp launch narratives.",
+    "flagged": false
+  },
+  {
+    "id": "EMP-011",
+    "name": "Priya Menon",
+    "age": 38,
+    "class": "Security",
+    "subjects": ["Threat Modeling", "Zero Trust"],
+    "attendance": 94,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 93 },
+      { "month": "Feb", "percentage": 95 },
+      { "month": "Mar", "percentage": 94 }
+    ],
+    "roleTitle": "Security Architect",
+    "email": "priya.menon@example.com",
+    "location": "Bengaluru",
+    "status": "Active",
+    "avatar": "https://randomuser.me/api/portraits/women/1.jpg",
+    "tags": ["Bug Bash"],
+    "projects": ["Shield Wall"],
+    "bio": "Designs layered defenses for scale.",
+    "flagged": false
+  },
+  {
+    "id": "EMP-012",
+    "name": "Oliver Grant",
+    "age": 33,
+    "class": "Support Engineering",
+    "subjects": ["Playbooks", "APM"],
+    "attendance": 89,
+    "attendanceHistory": [
+      { "month": "Jan", "percentage": 87 },
+      { "month": "Feb", "percentage": 90 },
+      { "month": "Mar", "percentage": 90 }
+    ],
+    "roleTitle": "Support Lead",
+    "email": "oliver.grant@example.com",
+    "location": "Dublin",
+    "status": "Active",
+    "avatar": "https://randomuser.me/api/portraits/men/2.jpg",
+    "tags": ["Runbook Guild"],
+    "projects": ["Signal Bridge"],
+    "bio": "Turns issue signals into product feedback.",
+    "flagged": false
+  }
+]
+
